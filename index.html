@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAFE 14 | Brewed for the Fearless</title>
+    <meta name="description" content="A futuristic, neon-infused cafe experience. Enjoy high-octane coffee blends.">
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Matter.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+</head>
+
+<body>
+    <div id="loading-screen">
+        <div class="loader-content">
+            <h1 class="glitch" data-text="INITIALIZING...">INITIALIZING...</h1>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="custom-cursor"></div>
+    <div id="cursor-glow"></div>
+
+    <div id="grid-bg"></div>
+    <div id="particle-container"></div>
+
+    <header class="navbar gravity-el">
+        <div class="logo">CAFE 14</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#about" class="hover-glow">About</a></li>
+                <li><a href="#menu" class="hover-glow">Menu</a></li>
+                <li><a href="#gallery" class="hover-glow">Gallery</a></li>
+                <li><a href="#contact" class="hover-glow">Contact</a></li>
+            </ul>
+        </nav>
+        <button id="gravity-btn" class="neon-btn glow-red">⚠ ANTI-GRAVITY</button>
+    </header>
+
+    <main id="main-content">
+        <section class="hero">
+            <h1 class="hero-title gravity-el glitch" data-text="CAFE 14">CAFE 14</h1>
+            <p class="hero-subtitle gravity-el">Brewed for the Fearless</p>
+            <div class="hero-image-wrap gravity-el neon-border">
+                <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80"
+                    alt="Neon Coffee Cup at Cafe 14" class="hero-img">
+            </div>
+            <a href="#menu" class="cta-btn neon-btn gravity-el glow-cyan impact">EXPLORE MENU</a>
+        </section>
+
+        <section id="about" class="about-section split-layout reveal">
+            <div class="about-content">
+                <h2 class="section-title gravity-el">THE LEGACY</h2>
+                <div class="about-text gravity-el">
+                    <p>Cafe 14 isn't just a coffee shop. It's a high-voltage recharge station for the dreamers, the
+                        hackers, and the urban legends who never sleep.</p>
+                    <p>Born in the neon shadows of Sector 14, we've been brewing liquid energy since the Great Surge.
+                        Every cup is encoded with the same rebellious spirit that fuels the underground.</p>
+                </div>
+            </div>
+            <div class="about-image gravity-el neon-border">
+                <img src="https://images.unsplash.com/photo-1559925393-8be0ec41b5ec?w=600&q=80"
+                    alt="Cyberpunk Cafe Interior">
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section reveal">
+            <h2 class="section-title gravity-el">OUR UPGRADES</h2>
+            <div class="menu-grid">
+                <div class="menu-card gravity-el neon-border tilt-card">
+                    <img src="https://images.unsplash.com/photo-1561047029-3000c872412e?w=500&q=80" alt="Neon Espresso">
+                    <h3>NEON ESPRESSO</h3>
+                    <p>Pure liquid voltage to jumpstart your neural pathways.</p>
+                    <span class="price pulse-price">$4.00</span>
+                </div>
+                <div class="menu-card gravity-el neon-border tilt-card">
+                    <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500&q=80"
+                        alt="Cyber Latte">
+                    <h3>CYBER LATTE</h3>
+                    <p>Smooth, frothy, encoded with caramel overtones.</p>
+                    <span class="price pulse-price">$5.50</span>
+                </div>
+                <div class="menu-card gravity-el neon-border tilt-card">
+                    <img src="https://images.unsplash.com/photo-1563240619-44ce02fbf608?w=500&q=80" alt="Quantum Brew">
+                    <h3>QUANTUM BREW</h3>
+                    <p>Existing in two states until observed. Served ice cold.</p>
+                    <span class="price pulse-price">$6.00</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section reveal">
+            <h2 class="section-title gravity-el">VISUAL OVERLOAD</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item gravity-el neon-border scatter-trigger">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500&q=80"
+                        alt="Coffee Aesthetic 1">
+                </div>
+                <div class="gallery-item gravity-el neon-border scatter-trigger">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500&q=80"
+                        alt="Coffee Aesthetic 2">
+                </div>
+                <div class="gallery-item gravity-el neon-border scatter-trigger">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=500&q=80"
+                        alt="Coffee Aesthetic 3">
+                </div>
+                <div class="gallery-item gravity-el neon-border scatter-trigger">
+                    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d744264?w=500&q=80"
+                        alt="Coffee Aesthetic 4">
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section reveal">
+            <h2 class="section-title gravity-el">ESTABLISH CONNECTION</h2>
+            <div class="contact-container gravity-el">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder=" ">
+                        <label for="name">NEURAL ID</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder=" ">
+                        <label for="email">DATA LINK (EMAIL)</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" required placeholder=" "></textarea>
+                        <label for="message">TRANSMISSION</label>
+                    </div>
+                    <button type="submit" class="neon-btn glow-red impact-btn">SEND FREQUENCY</button>
+                    <div id="form-status"></div>
+                </form>
+            </div>
+        </section>
+
+        <footer class="footer gravity-el">
+            <p>&copy; 2099 CAFE 14. All synthetics reserved.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
